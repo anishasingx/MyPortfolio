@@ -10,7 +10,7 @@ const Footer = () => {
                 <div className="mx-3 px-1  bg-white animate"><SiGmail size={15} color="#E43315" /></div>
                 <div className="mx-3 px-1  bg-white animate"><FaTelegram size={15} color="#0088cc" /></div>
             </div>
-            <div className="col-6 text-end text-white">Created By Ritesh</div>
+            <div className="col-6 text-end text-white">Created By Anisha</div>
         </div>
      </div>
   )

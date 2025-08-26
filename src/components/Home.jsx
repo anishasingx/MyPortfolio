@@ -56,7 +56,7 @@ const Home = () => {
                 HELLO
             </div>
             <div className='mt-2 border-bottom border-2 pb-3'>
-                <p className='fs-1 m-0' >I'm <span className='fw-bold'>Ritesh Soni</span></p>
+                <p className='fs-1 m-0' >I'm <span className='fw-bold'>Anisha</span></p>
                 <ReactTyped
                     className='display-3 fw-bold text-danger'
                     strings={["Programmer","Developer","Coder",]}
